@@ -1,0 +1,9 @@
+.env
+dist/
+build/
+gradients/
+out/
+output/
+__pycache__/
+*.pyc
+*.spec

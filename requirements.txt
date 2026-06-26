@@ -1,0 +1,9 @@
+# Core
+openai>=1.58.0          # text generation via Featherless (OpenAI-compatible) or OpenAI
+numpy>=2.0              # image math (meshgrad, cbconvert, reversify)
+Pillow>=10.0           # image I/O + filters
+scipy>=1.11            # region labeling / morphology (cbconvert, reversify)
+
+# Optional
+anthropic>=0.42.0      # only if you use --provider claude in generator.py
+pyinstaller>=6.11.0    # only for build_exe.bat (legacy single-prompt tool)
